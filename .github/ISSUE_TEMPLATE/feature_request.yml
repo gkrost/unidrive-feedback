@@ -1,0 +1,48 @@
+name: Feature request
+description: Something UniDrive should do, or do differently.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem first, not the solution. What is in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would help?
+      description: What you would like UniDrive to do, if you have an idea.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - UniDrive for Windows
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Which cloud service does this concern?
+      multiple: true
+      options:
+        - Microsoft OneDrive
+        - Internxt
+        - A service UniDrive does not support yet
+        - None in particular
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead? (optional)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the open issues for this request.
+          required: true

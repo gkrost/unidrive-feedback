@@ -1,0 +1,91 @@
+name: Bug report
+description: The UniDrive app did not do what it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. You do not need to know which part of UniDrive is at fault; finding that out is our job.
+        Please leave out passwords, sign-in tokens and recovery keys.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - UniDrive for Windows
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Which cloud service were you using?
+      multiple: true
+      options:
+        - Microsoft OneDrive
+        - Internxt
+        - None yet. The problem came before or during setup.
+    validations:
+      required: true
+  - type: checkboxes
+    id: where
+    attributes:
+      label: Where did you notice it?
+      options:
+        - label: File Explorer. A UniDrive folder, its icons, opening or saving files.
+        - label: The tray icon and its popup.
+        - label: Settings.
+        - label: The first-run wizard, or signing in.
+        - label: The Activity window.
+        - label: Somewhere else.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw. Copy the exact wording of any message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it happen?
+      description: Step by step, starting from where you were in UniDrive.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: Settings > About shows two lines, "Client Build:" and "Engine Build:". Copy both.
+      placeholder: "Client Build: <version> · Engine Build: <version>"
+    validations:
+      required: true
+  - type: textarea
+    id: pc
+    attributes:
+      label: PC and Windows version (optional)
+      description: For example Windows 11 24H2, a work or school PC, a VPN or a proxy.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics zip (optional)
+      description: Drag the zip into this box to attach it. Settings > Diagnostics > Send feedback… creates it on your PC. UniDrive sends nothing by itself. Look through the zip before you attach it.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the open issues for this problem.
+          required: true
+        - label: This report contains no password, sign-in token or recovery key.
+          required: true
