@@ -7,7 +7,7 @@ Please do not open a public issue for a security problem. Two ways reach us:
 - GitHub's private vulnerability reporting: **Security** tab, then **Report a vulnerability**. The report and the discussion stay confidential until a fix is published.
 - E-mail to unidrive@logic-arts.com. Do not put secrets in the mail. If you need to share sensitive details, say so and we arrange a way.
 
-This policy covers the UniDrive apps for Windows: the app and the engine build that comes with it. The open-source command-line engine has its own policy and its own contact, in [its repository](https://github.com/gkrost/unidrive-cli/blob/main/SECURITY.md).
+This policy covers the UniDrive apps for Windows: the app and the engine build that comes with it. The open-source command-line engine has its own policy and its own contact, in [its repository](https://github.com/gkrost/universal-drive-core/blob/main/SECURITY.md).
 
 ## Supported versions
 

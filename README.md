@@ -11,7 +11,7 @@ The public tracker for the UniDrive apps. It holds issues and nothing else: no c
 | Report that the Windows app misbehaved | [Bug report](https://github.com/gkrost/unidrive-feedback/issues/new?template=bug_report.yml) |
 | Ask for a feature | [Feature request](https://github.com/gkrost/unidrive-feedback/issues/new?template=feature_request.yml) |
 | Ask a question | [Question](https://github.com/gkrost/unidrive-feedback/issues/new?template=question.yml) |
-| Report a problem with the command-line engine, used without the app | [The engine's tracker](https://github.com/gkrost/unidrive-cli/issues) |
+| Report a problem with the command-line engine, used without the app | [The engine's tracker](https://github.com/gkrost/universal-drive-core/issues) |
 | Report a security problem | [Privately, as described in SECURITY.md](SECURITY.md). Never in a public issue |
 
 Before you open a report, [search the open issues](https://github.com/gkrost/unidrive-feedback/issues?q=is%3Aissue+is%3Aopen). If your problem is there, add what you know to that issue instead of opening a second one.
