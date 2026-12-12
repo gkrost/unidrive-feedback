@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Command-line engine only, without the Windows app
-    url: https://github.com/gkrost/unidrive-cli/issues
+    url: https://github.com/gkrost/universal-drive-core/issues
     about: Problems with the unidrive command line, with a mount on Linux, or with the engine on its own belong in the engine's tracker.
   - name: Security problem
     url: https://github.com/gkrost/unidrive-feedback/security/advisories/new
